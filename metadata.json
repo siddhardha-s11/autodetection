@@ -1,0 +1,6 @@
+{
+  "name": "Phishing Detection System",
+  "description": "Comprehensive cybersecurity analysis platform for identifying suspicious URLs and phishing emails using rule-based heuristics and Gemini AI threat intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
